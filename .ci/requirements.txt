@@ -3,5 +3,5 @@ aiohttp
 tinys3
 twine
 psutil
-pyOpenSSL==18.0.0
+pyOpenSSL==26.0.0
 flake8>=3.7.5
